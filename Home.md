@@ -15,3 +15,6 @@ Basically I used: Content Provider, Content Resolver, Contracts and DBHelper for
 2. Ordered by days left
 3. Warning when the dateline is near
 4. Improve the design
+
+
+Now a notification is display when there are no days remaining to complete the task, but it need to be a Broadcast!
